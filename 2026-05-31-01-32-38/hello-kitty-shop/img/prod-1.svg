@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#FFE4F0"/>
+      <stop offset="100%" style="stop-color:#FFAFD2"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" rx="24"/>
+  <!-- Stars deco -->
+  <text x="40" y="70" font-size="22" opacity="0.4">⭐</text>
+  <text x="330" y="80" font-size="18" opacity="0.4">⭐</text>
+  <text x="60" y="340" font-size="16" opacity="0.3">💕</text>
+  <text x="320" y="330" font-size="16" opacity="0.3">💕</text>
+
+  <!-- Body / torso -->
+  <ellipse cx="200" cy="295" rx="70" ry="75" fill="white" stroke="#E8C0CE" stroke-width="2"/>
+  <!-- Dress / outfit -->
+  <ellipse cx="200" cy="310" rx="68" ry="65" fill="#FFB6C1"/>
+  <!-- Overalls straps -->
+  <rect x="178" y="248" width="16" height="50" fill="#FF6B9D" rx="8"/>
+  <rect x="206" y="248" width="16" height="50" fill="#FF6B9D" rx="8"/>
+  <!-- Outfit center bow -->
+  <path d="M185 280 Q200 270 215 280 Q200 290 185 280Z" fill="#FF1744"/>
+  <circle cx="200" cy="280" r="5" fill="#CC0000"/>
+  <!-- Arms -->
+  <ellipse cx="135" cy="290" rx="22" ry="12" fill="white" stroke="#E8C0CE" stroke-width="1.5" transform="rotate(-30 135 290)"/>
+  <ellipse cx="265" cy="290" rx="22" ry="12" fill="white" stroke="#E8C0CE" stroke-width="1.5" transform="rotate(30 265 290)"/>
+  <!-- Legs -->
+  <ellipse cx="177" cy="360" rx="20" ry="12" fill="white" stroke="#E8C0CE" stroke-width="1.5"/>
+  <ellipse cx="223" cy="360" rx="20" ry="12" fill="white" stroke="#E8C0CE" stroke-width="1.5"/>
+  <!-- Shoes -->
+  <ellipse cx="177" cy="372" rx="22" ry="10" fill="#FF6B9D"/>
+  <ellipse cx="223" cy="372" rx="22" ry="10" fill="#FF6B9D"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="170" rx="85" ry="80" fill="white" stroke="#E8C0CE" stroke-width="2"/>
+  <!-- Left ear -->
+  <ellipse cx="133" cy="103" rx="28" ry="32" fill="white" stroke="#E8C0CE" stroke-width="2"/>
+  <!-- Right ear -->
+  <ellipse cx="267" cy="103" rx="28" ry="32" fill="white" stroke="#E8C0CE" stroke-width="2"/>
+  <!-- Ear inner -->
+  <ellipse cx="133" cy="105" rx="16" ry="20" fill="#FFD0E8"/>
+  <ellipse cx="267" cy="105" rx="16" ry="20" fill="#FFD0E8"/>
+
+  <!-- Eyes -->
+  <ellipse cx="175" cy="162" rx="14" ry="16" fill="#1A1A1A"/>
+  <ellipse cx="225" cy="162" rx="14" ry="16" fill="#1A1A1A"/>
+  <circle cx="180" cy="156" r="5" fill="white"/>
+  <circle cx="230" cy="156" r="5" fill="white"/>
+  <circle cx="182" cy="154" r="2.5" fill="white"/>
+  <circle cx="232" cy="154" r="2.5" fill="white"/>
+
+  <!-- Nose -->
+  <ellipse cx="200" cy="183" rx="9" ry="6" fill="#FF9AAC"/>
+
+  <!-- Whiskers -->
+  <line x1="140" y1="175" x2="188" y2="180" stroke="#AAA" stroke-width="1.5"/>
+  <line x1="140" y1="185" x2="188" y2="185" stroke="#AAA" stroke-width="1.5"/>
+  <line x1="140" y1="195" x2="188" y2="192" stroke="#AAA" stroke-width="1.5"/>
+  <line x1="212" y1="180" x2="260" y2="175" stroke="#AAA" stroke-width="1.5"/>
+  <line x1="212" y1="185" x2="260" y2="185" stroke="#AAA" stroke-width="1.5"/>
+  <line x1="212" y1="192" x2="260" y2="195" stroke="#AAA" stroke-width="1.5"/>
+
+  <!-- Bow on head -->
+  <path d="M225 108 Q248 92 260 110 Q248 118 225 108Z" fill="#FF1744"/>
+  <path d="M225 108 Q202 92 190 110 Q202 118 225 108Z" fill="#CC0000"/>
+  <circle cx="225" cy="108" r="7" fill="#FF1744"/>
+
+  <!-- Label -->
+  <rect x="100" y="388" width="200" height="0" rx="10" fill="#FF1744"/>
+</svg>

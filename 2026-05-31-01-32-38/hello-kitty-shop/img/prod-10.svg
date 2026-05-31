@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#F1F8E9"/>
+      <stop offset="100%" style="stop-color:#AED581"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" rx="24"/>
+  <text x="35" y="65" font-size="20" opacity="0.4">🖊️</text>
+  <text x="330" y="75" font-size="18" opacity="0.4">🎨</text>
+
+  <!-- Body -->
+  <ellipse cx="200" cy="298" rx="68" ry="74" fill="white" stroke="#AED581" stroke-width="2"/>
+  <ellipse cx="200" cy="314" rx="65" ry="62" fill="#F1F8E9"/>
+  <path d="M140 318 Q168 306 200 318 Q232 306 260 318 Q260 355 200 360 Q140 355 140 318Z" fill="#8BC34A"/>
+  <!-- Pencil case carried -->
+  <rect x="148" y="258" width="104" height="52" fill="#FFE4F0" rx="16" stroke="#FF6B9D" stroke-width="2.5"/>
+  <!-- Zipper pull -->
+  <circle cx="200" cy="260" r="6" fill="#FFD700" stroke="#FFA000" stroke-width="1.5"/>
+  <!-- Pencils sticking out -->
+  <rect x="166" y="242" width="10" height="26" fill="#FF1744" rx="3"/>
+  <rect x="181" y="238" width="10" height="30" fill="#FFD700" rx="3"/>
+  <rect x="196" y="240" width="10" height="28" fill="#4CAF50" rx="3"/>
+  <rect x="211" y="238" width="10" height="30" fill="#2196F3" rx="3"/>
+  <rect x="226" y="242" width="10" height="26" fill="#9C27B0" rx="3"/>
+  <!-- Kitty on case -->
+  <circle cx="200" cy="282" r="14" fill="white" stroke="#FF6B9D" stroke-width="1.5"/>
+  <circle cx="195" cy="278" r="4" fill="#1A1A1A"/>
+  <circle cx="205" cy="278" r="4" fill="#1A1A1A"/>
+  <ellipse cx="200" cy="285" rx="4" ry="2.5" fill="#FF9AAC"/>
+  <!-- Arms -->
+  <ellipse cx="133" cy="285" rx="22" ry="12" fill="white" stroke="#AED581" stroke-width="1.5" transform="rotate(-28 133 285)"/>
+  <ellipse cx="267" cy="285" rx="22" ry="12" fill="white" stroke="#AED581" stroke-width="1.5" transform="rotate(28 267 285)"/>
+  <!-- Shoes -->
+  <ellipse cx="180" cy="370" rx="23" ry="11" fill="#558B2F"/>
+  <ellipse cx="220" cy="370" rx="23" ry="11" fill="#558B2F"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="168" rx="84" ry="82" fill="white" stroke="#AED581" stroke-width="2"/>
+  <ellipse cx="133" cy="100" rx="28" ry="32" fill="white" stroke="#AED581" stroke-width="2"/>
+  <ellipse cx="267" cy="100" rx="28" ry="32" fill="white" stroke="#AED581" stroke-width="2"/>
+  <ellipse cx="133" cy="103" rx="16" ry="20" fill="#DCEDC8"/>
+  <ellipse cx="267" cy="103" rx="16" ry="20" fill="#DCEDC8"/>
+
+  <ellipse cx="175" cy="162" rx="14" ry="16" fill="#1A1A1A"/>
+  <ellipse cx="225" cy="162" rx="14" ry="16" fill="#1A1A1A"/>
+  <circle cx="180" cy="156" r="5" fill="white"/>
+  <circle cx="230" cy="156" r="5" fill="white"/>
+  <circle cx="182" cy="154" r="2.5" fill="white"/>
+  <circle cx="232" cy="154" r="2.5" fill="white"/>
+  <ellipse cx="200" cy="183" rx="9" ry="6" fill="#FF9AAC"/>
+  <line x1="140" y1="175" x2="188" y2="180" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="140" y1="185" x2="188" y2="185" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="212" y1="180" x2="260" y2="175" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="212" y1="185" x2="260" y2="185" stroke="#CCC" stroke-width="1.5"/>
+
+  <path d="M228 108 Q252 92 262 112 Q252 120 228 108Z" fill="#558B2F"/>
+  <path d="M228 108 Q204 92 194 112 Q204 120 228 108Z" fill="#33691E"/>
+  <circle cx="228" cy="108" r="8" fill="#8BC34A"/>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#E8F5E9"/>
+      <stop offset="100%" style="stop-color:#81C784"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" rx="24"/>
+  <text x="35" y="65" font-size="20" opacity="0.4">🎒</text>
+  <text x="330" y="75" font-size="18" opacity="0.4">🌿</text>
+
+  <!-- Backpack (behind kitty) -->
+  <!-- Backpack straps -->
+  <rect x="162" y="215" width="16" height="110" fill="#4CAF50" rx="8"/>
+  <rect x="222" y="215" width="16" height="110" fill="#4CAF50" rx="8"/>
+  <!-- Backpack body -->
+  <rect x="130" y="215" width="140" height="140" fill="#66BB6A" rx="20" stroke="#43A047" stroke-width="2"/>
+  <!-- Front pocket -->
+  <rect x="148" y="280" width="104" height="65" fill="#4CAF50" rx="12" stroke="#388E3C" stroke-width="2"/>
+  <!-- Kitty face on front pocket -->
+  <circle cx="200" cy="308" r="22" fill="white" stroke="#A5D6A7" stroke-width="2"/>
+  <circle cx="192" cy="303" r="6" fill="#1A1A1A"/>
+  <circle cx="208" cy="303" r="6" fill="#1A1A1A"/>
+  <circle cx="194" cy="301" r="2.5" fill="white"/>
+  <circle cx="210" cy="301" r="2.5" fill="white"/>
+  <ellipse cx="200" cy="311" rx="5" ry="3.5" fill="#FF9AAC"/>
+  <!-- Pocket zip -->
+  <path d="M155 280 Q200 273 245 280" stroke="#FFF" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- Top handle -->
+  <path d="M178 215 Q200 202 222 215" fill="none" stroke="#43A047" stroke-width="8" stroke-linecap="round"/>
+  <!-- Keychain bow charm -->
+  <line x1="156" y1="280" x2="148" y2="298" stroke="#FF6B9D" stroke-width="2"/>
+  <path d="M141 298 Q148 292 155 298 Q148 304 141 298Z" fill="#FF1744"/>
+  <circle cx="148" cy="298" r="4" fill="#FF1744"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="160" rx="84" ry="82" fill="white" stroke="#81C784" stroke-width="2"/>
+  <ellipse cx="133" cy="92" rx="28" ry="32" fill="white" stroke="#81C784" stroke-width="2"/>
+  <ellipse cx="267" cy="92" rx="28" ry="32" fill="white" stroke="#81C784" stroke-width="2"/>
+  <ellipse cx="133" cy="95" rx="16" ry="20" fill="#C8E6C9"/>
+  <ellipse cx="267" cy="95" rx="16" ry="20" fill="#C8E6C9"/>
+
+  <ellipse cx="175" cy="154" rx="14" ry="16" fill="#1A1A1A"/>
+  <ellipse cx="225" cy="154" rx="14" ry="16" fill="#1A1A1A"/>
+  <circle cx="180" cy="148" r="5" fill="white"/>
+  <circle cx="230" cy="148" r="5" fill="white"/>
+  <circle cx="182" cy="146" r="2.5" fill="white"/>
+  <circle cx="232" cy="146" r="2.5" fill="white"/>
+  <ellipse cx="162" cy="178" rx="14" ry="8" fill="#FF8FAB" opacity="0.4"/>
+  <ellipse cx="238" cy="178" rx="14" ry="8" fill="#FF8FAB" opacity="0.4"/>
+  <ellipse cx="200" cy="175" rx="9" ry="6" fill="#FF9AAC"/>
+  <line x1="140" y1="165" x2="188" y2="170" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="140" y1="175" x2="188" y2="175" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="212" y1="170" x2="260" y2="165" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="212" y1="175" x2="260" y2="175" stroke="#CCC" stroke-width="1.5"/>
+
+  <!-- Green bow -->
+  <path d="M228 100 Q252 84 262 104 Q252 112 228 100Z" fill="#388E3C"/>
+  <path d="M228 100 Q204 84 194 104 Q204 112 228 100Z" fill="#2E7D32"/>
+  <circle cx="228" cy="100" r="8" fill="#4CAF50"/>
+</svg>

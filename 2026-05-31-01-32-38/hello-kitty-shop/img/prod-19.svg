@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#FFF3E0"/>
+      <stop offset="100%" style="stop-color:#FFB74D"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" rx="24"/>
+  <text x="35" y="65" font-size="20" opacity="0.4">🧢</text>
+  <text x="330" y="75" font-size="18" opacity="0.4">😎</text>
+
+  <!-- Body -->
+  <ellipse cx="200" cy="298" rx="68" ry="74" fill="white" stroke="#FFB74D" stroke-width="2"/>
+  <ellipse cx="200" cy="314" rx="65" ry="62" fill="#FFF3E0"/>
+  <path d="M140 318 Q168 306 200 318 Q232 306 260 318 Q260 355 200 360 Q140 355 140 318Z" fill="#FB8C00"/>
+  <!-- Arms -->
+  <ellipse cx="133" cy="285" rx="22" ry="12" fill="white" stroke="#FFB74D" stroke-width="1.5" transform="rotate(-28 133 285)"/>
+  <ellipse cx="267" cy="285" rx="22" ry="12" fill="white" stroke="#FFB74D" stroke-width="1.5" transform="rotate(28 267 285)"/>
+  <!-- Thumbs up pose -->
+  <circle cx="120" cy="275" r="12" fill="white" stroke="#FFB74D" stroke-width="2"/>
+  <text x="113" y="280" font-size="14">👍</text>
+  <!-- Shoes -->
+  <ellipse cx="180" cy="370" rx="23" ry="11" fill="#E65100"/>
+  <ellipse cx="220" cy="370" rx="23" ry="11" fill="#E65100"/>
+
+  <!-- CAP on head — very prominent -->
+  <!-- Cap crown -->
+  <path d="M122 155 Q200 85 278 155" fill="#FF6B9D" stroke="#E91E63" stroke-width="2"/>
+  <!-- Brim -->
+  <ellipse cx="200" cy="165" rx="95" ry="22" fill="#FF6B9D" stroke="#E91E63" stroke-width="2"/>
+  <!-- Cap front panel seam -->
+  <line x1="200" y1="88" x2="200" y2="165" stroke="#E91E63" stroke-width="2"/>
+  <line x1="200" y1="88" x2="162" y2="120" stroke="#E91E63" stroke-width="1.5" opacity="0.5"/>
+  <line x1="200" y1="88" x2="238" y2="120" stroke="#E91E63" stroke-width="1.5" opacity="0.5"/>
+  <!-- Kitty emblem on cap -->
+  <circle cx="200" cy="130" r="22" fill="white" stroke="#E91E63" stroke-width="2"/>
+  <circle cx="192" cy="126" r="6" fill="#1A1A1A"/>
+  <circle cx="208" cy="126" r="6" fill="#1A1A1A"/>
+  <ellipse cx="200" cy="134" rx="5" ry="3.5" fill="#FF9AAC"/>
+  <!-- Bow small on cap -->
+  <path d="M215 120 Q225 114 230 122 Q225 128 215 120Z" fill="#FF1744"/>
+  <path d="M215 120 Q205 114 200 122 Q205 128 215 120Z" fill="#CC0000"/>
+  <circle cx="215" cy="120" r="4" fill="#FF1744"/>
+  <!-- Adjustable strap at back -->
+  <rect x="160" y="175" width="80" height="12" fill="#E91E63" rx="6"/>
+
+  <!-- Face (below cap brim) -->
+  <ellipse cx="200" cy="210" rx="80" ry="70" fill="white" stroke="#FFB74D" stroke-width="2"/>
+  <!-- Ears sticking under cap -->
+  <ellipse cx="145" cy="170" rx="24" ry="28" fill="white" stroke="#FFB74D" stroke-width="2"/>
+  <ellipse cx="255" cy="170" rx="24" ry="28" fill="white" stroke="#FFB74D" stroke-width="2"/>
+  <ellipse cx="145" cy="172" rx="14" ry="18" fill="#FFD0B0"/>
+  <ellipse cx="255" cy="172" rx="14" ry="18" fill="#FFD0B0"/>
+
+  <ellipse cx="178" cy="205" rx="13" ry="15" fill="#1A1A1A"/>
+  <ellipse cx="222" cy="205" rx="13" ry="15" fill="#1A1A1A"/>
+  <circle cx="183" cy="200" r="4.5" fill="white"/>
+  <circle cx="227" cy="200" r="4.5" fill="white"/>
+  <circle cx="185" cy="198" r="2.2" fill="white"/>
+  <circle cx="229" cy="198" r="2.2" fill="white"/>
+  <ellipse cx="162" cy="226" rx="13" ry="8" fill="#FF8FAB" opacity="0.4"/>
+  <ellipse cx="238" cy="226" rx="13" ry="8" fill="#FF8FAB" opacity="0.4"/>
+  <ellipse cx="200" cy="223" rx="8" ry="5.5" fill="#FF9AAC"/>
+  <line x1="148" y1="212" x2="185" y2="216" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="148" y1="221" x2="185" y2="221" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="215" y1="216" x2="252" y2="212" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="215" y1="221" x2="252" y2="221" stroke="#CCC" stroke-width="1.5"/>
+</svg>

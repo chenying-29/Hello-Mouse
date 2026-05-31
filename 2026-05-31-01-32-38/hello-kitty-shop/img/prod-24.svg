@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#FFF8E1"/>
+      <stop offset="100%" style="stop-color:#FFE082"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" rx="24"/>
+  <text x="35" y="65" font-size="20" opacity="0.4">🍱</text>
+  <text x="330" y="75" font-size="18" opacity="0.4">🍎</text>
+
+  <!-- Body -->
+  <ellipse cx="200" cy="298" rx="68" ry="74" fill="white" stroke="#FFE082" stroke-width="2"/>
+  <ellipse cx="200" cy="314" rx="65" ry="62" fill="#FFF8E1"/>
+  <path d="M140 318 Q168 306 200 318 Q232 306 260 318 Q260 355 200 360 Q140 355 140 318Z" fill="#FFC107"/>
+  <!-- Lunch bag -->
+  <!-- Bag body -->
+  <rect x="148" y="242" width="104" height="80" fill="#A5D6A7" rx="16" stroke="#66BB6A" stroke-width="2"/>
+  <!-- Top roll seal -->
+  <rect x="148" y="232" width="104" height="20" fill="#66BB6A" rx="10"/>
+  <rect x="148" y="232" width="104" height="10" fill="#81C784" rx="8"/>
+  <!-- Handle clip -->
+  <path d="M180 232 Q200 218 220 232" fill="none" stroke="#66BB6A" stroke-width="6" stroke-linecap="round"/>
+  <!-- Kitty face on bag -->
+  <circle cx="200" cy="278" r="24" fill="white" stroke="#A5D6A7" stroke-width="2"/>
+  <circle cx="191" cy="273" r="7" fill="#1A1A1A"/>
+  <circle cx="209" cy="273" r="7" fill="#1A1A1A"/>
+  <circle cx="194" cy="270" r="2.5" fill="white"/>
+  <circle cx="212" cy="270" r="2.5" fill="white"/>
+  <ellipse cx="200" cy="281" rx="5.5" ry="3.5" fill="#FF9AAC"/>
+  <line x1="176" y1="272" x2="192" y2="276" stroke="#CCC" stroke-width="1.2"/>
+  <line x1="176" y1="279" x2="192" y2="279" stroke="#CCC" stroke-width="1.2"/>
+  <line x1="208" y1="276" x2="224" y2="272" stroke="#CCC" stroke-width="1.2"/>
+  <line x1="208" y1="279" x2="224" y2="279" stroke="#CCC" stroke-width="1.2"/>
+  <!-- Bow charm on bag -->
+  <path d="M213 268 Q222 262 226 270 Q222 276 213 268Z" fill="#FF1744"/>
+  <path d="M213 268 Q204 262 200 270 Q204 276 213 268Z" fill="#CC0000"/>
+  <circle cx="213" cy="268" r="4" fill="#FF1744"/>
+  <!-- Food emojis visible through bag deco -->
+  <text x="162" y="318" font-size="18" opacity="0.6">🍎</text>
+  <text x="198" y="318" font-size="16" opacity="0.5">🥕</text>
+  <text x="228" y="318" font-size="16" opacity="0.5">🧁</text>
+  <!-- Arms -->
+  <ellipse cx="133" cy="285" rx="22" ry="12" fill="white" stroke="#FFE082" stroke-width="1.5" transform="rotate(-28 133 285)"/>
+  <ellipse cx="267" cy="285" rx="22" ry="12" fill="white" stroke="#FFE082" stroke-width="1.5" transform="rotate(28 267 285)"/>
+  <!-- Shoes -->
+  <ellipse cx="180" cy="370" rx="23" ry="11" fill="#F9A825"/>
+  <ellipse cx="220" cy="370" rx="23" ry="11" fill="#F9A825"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="165" rx="84" ry="82" fill="white" stroke="#FFE082" stroke-width="2"/>
+  <ellipse cx="133" cy="97" rx="28" ry="32" fill="white" stroke="#FFE082" stroke-width="2"/>
+  <ellipse cx="267" cy="97" rx="28" ry="32" fill="white" stroke="#FFE082" stroke-width="2"/>
+  <ellipse cx="133" cy="100" rx="16" ry="20" fill="#FFF9C4"/>
+  <ellipse cx="267" cy="100" rx="16" ry="20" fill="#FFF9C4"/>
+
+  <ellipse cx="175" cy="159" rx="14" ry="16" fill="#1A1A1A"/>
+  <ellipse cx="225" cy="159" rx="14" ry="16" fill="#1A1A1A"/>
+  <circle cx="180" cy="153" r="5" fill="white"/>
+  <circle cx="230" cy="153" r="5" fill="white"/>
+  <circle cx="182" cy="151" r="2.5" fill="white"/>
+  <circle cx="232" cy="151" r="2.5" fill="white"/>
+  <!-- Smile/happy -->
+  <ellipse cx="162" cy="184" rx="14" ry="8" fill="#FF8FAB" opacity="0.4"/>
+  <ellipse cx="238" cy="184" rx="14" ry="8" fill="#FF8FAB" opacity="0.4"/>
+  <ellipse cx="200" cy="179" rx="9" ry="6" fill="#FF9AAC"/>
+  <path d="M188 186 Q200 194 212 186" stroke="#555" stroke-width="2" fill="none"/>
+  <line x1="140" y1="171" x2="188" y2="176" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="140" y1="181" x2="188" y2="181" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="212" y1="176" x2="260" y2="171" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="212" y1="181" x2="260" y2="181" stroke="#CCC" stroke-width="1.5"/>
+
+  <!-- Yellow bow -->
+  <path d="M228 104 Q252 88 262 108 Q252 116 228 104Z" fill="#F9A825"/>
+  <path d="M228 104 Q204 88 194 108 Q204 116 228 104Z" fill="#E65100"/>
+  <circle cx="228" cy="104" r="8" fill="#FFC107"/>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#FFF9C4"/>
+      <stop offset="100%" style="stop-color:#FFF176"/>
+    </radialGradient>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF6B6B"/>
+      <stop offset="20%" style="stop-color:#FFD93D"/>
+      <stop offset="40%" style="stop-color:#6BCB77"/>
+      <stop offset="60%" style="stop-color:#4D96FF"/>
+      <stop offset="80%" style="stop-color:#C77DFF"/>
+      <stop offset="100%" style="stop-color:#FF6B9D"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" rx="24"/>
+  <text x="35" y="65" font-size="22" opacity="0.5">🌈</text>
+  <text x="330" y="80" font-size="18" opacity="0.5">✨</text>
+  <text x="50" y="345" font-size="16" opacity="0.4">🌟</text>
+  <text x="322" y="335" font-size="16" opacity="0.4">🌟</text>
+
+  <!-- Rainbow body outfit -->
+  <ellipse cx="200" cy="300" rx="70" ry="76" fill="url(#rainbow)"/>
+  <!-- White overlay shirt -->
+  <ellipse cx="200" cy="268" rx="55" ry="38" fill="white" opacity="0.5"/>
+  <!-- Colorful skirt ruffles -->
+  <path d="M135 310 Q155 295 175 315 Q195 295 215 315 Q235 295 255 315 Q268 310 265 330 Q200 345 135 330Z" fill="url(#rainbow)" opacity="0.8"/>
+  <!-- Arms -->
+  <ellipse cx="132" cy="288" rx="24" ry="13" fill="url(#rainbow)" transform="rotate(-25 132 288)"/>
+  <ellipse cx="268" cy="288" rx="24" ry="13" fill="url(#rainbow)" transform="rotate(25 268 288)"/>
+  <!-- Hands holding stars -->
+  <text x="100" y="288" font-size="20">⭐</text>
+  <text x="268" y="288" font-size="20">⭐</text>
+  <!-- Shoes rainbow -->
+  <ellipse cx="178" cy="370" rx="24" ry="12" fill="#FF6B6B"/>
+  <ellipse cx="222" cy="370" rx="24" ry="12" fill="#4D96FF"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="168" rx="85" ry="82" fill="white" stroke="#FFF176" stroke-width="2"/>
+  <ellipse cx="133" cy="100" rx="28" ry="32" fill="white" stroke="#FFF176" stroke-width="2"/>
+  <ellipse cx="267" cy="100" rx="28" ry="32" fill="white" stroke="#FFF176" stroke-width="2"/>
+  <ellipse cx="133" cy="102" rx="16" ry="20" fill="#FFECB3"/>
+  <ellipse cx="267" cy="102" rx="16" ry="20" fill="#FFECB3"/>
+
+  <!-- Eyes — sparkling -->
+  <ellipse cx="175" cy="162" rx="14" ry="16" fill="#1A1A1A"/>
+  <ellipse cx="225" cy="162" rx="14" ry="16" fill="#1A1A1A"/>
+  <circle cx="180" cy="156" r="5" fill="white"/>
+  <circle cx="230" cy="156" r="5" fill="white"/>
+  <circle cx="182" cy="154" r="2.5" fill="white"/>
+  <circle cx="232" cy="154" r="2.5" fill="white"/>
+  <!-- Star sparkles in eyes -->
+  <text x="163" y="170" font-size="10" fill="white">✦</text>
+  <text x="213" y="170" font-size="10" fill="white">✦</text>
+
+  <ellipse cx="200" cy="183" rx="9" ry="6" fill="#FF9AAC"/>
+  <!-- Blush -->
+  <ellipse cx="162" cy="190" rx="14" ry="8" fill="#FFB3C8" opacity="0.5"/>
+  <ellipse cx="238" cy="190" rx="14" ry="8" fill="#FFB3C8" opacity="0.5"/>
+  <!-- Whiskers -->
+  <line x1="140" y1="175" x2="188" y2="180" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="140" y1="185" x2="188" y2="185" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="212" y1="180" x2="260" y2="175" stroke="#CCC" stroke-width="1.5"/>
+  <line x1="212" y1="185" x2="260" y2="185" stroke="#CCC" stroke-width="1.5"/>
+
+  <!-- Rainbow bow -->
+  <path d="M228 108 Q252 92 262 112 Q252 120 228 108Z" fill="url(#rainbow)"/>
+  <path d="M228 108 Q204 92 194 112 Q204 120 228 108Z" fill="url(#rainbow)"/>
+  <circle cx="228" cy="108" r="8" fill="url(#rainbow)"/>
+</svg>

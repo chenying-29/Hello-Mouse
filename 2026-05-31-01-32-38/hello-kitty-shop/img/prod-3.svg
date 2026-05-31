@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#FFF8E1"/>
+      <stop offset="100%" style="stop-color:#FFCC80"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" rx="24"/>
+  <!-- Snow flakes -->
+  <text x="40" y="65" font-size="22" opacity="0.5">❄️</text>
+  <text x="330" y="80" font-size="18" opacity="0.5">❄️</text>
+  <text x="60" y="345" font-size="18" opacity="0.4">⛄</text>
+  <text x="310" y="340" font-size="16" opacity="0.4">🎄</text>
+
+  <!-- Christmas outfit body -->
+  <ellipse cx="200" cy="300" rx="70" ry="76" fill="#D32F2F"/>
+  <!-- White fur trim -->
+  <ellipse cx="200" cy="230" rx="72" ry="15" fill="white"/>
+  <!-- Belt -->
+  <rect x="155" y="278" width="90" height="18" fill="#1A1A1A" rx="4"/>
+  <rect x="192" y="274" width="16" height="26" fill="#FFD700" rx="2"/>
+  <!-- Arms -->
+  <ellipse cx="132" cy="288" rx="24" ry="13" fill="#D32F2F" stroke="#B71C1C" stroke-width="1.5" transform="rotate(-25 132 288)"/>
+  <ellipse cx="268" cy="288" rx="24" ry="13" fill="#D32F2F" stroke="#B71C1C" stroke-width="1.5" transform="rotate(25 268 288)"/>
+  <!-- White cuffs -->
+  <ellipse cx="118" cy="281" rx="14" ry="9" fill="white" transform="rotate(-25 118 281)"/>
+  <ellipse cx="282" cy="281" rx="14" ry="9" fill="white" transform="rotate(25 282 281)"/>
+  <!-- Boots -->
+  <ellipse cx="178" cy="368" rx="25" ry="13" fill="#1A1A1A"/>
+  <ellipse cx="222" cy="368" rx="25" ry="13" fill="#1A1A1A"/>
+  <!-- Boots highlight -->
+  <ellipse cx="172" cy="364" rx="10" ry="5" fill="#444" opacity="0.6"/>
+  <ellipse cx="216" cy="364" rx="10" ry="5" fill="#444" opacity="0.6"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="168" rx="85" ry="82" fill="white" stroke="#FFD0D0" stroke-width="2"/>
+  <ellipse cx="133" cy="100" rx="28" ry="32" fill="white" stroke="#FFD0D0" stroke-width="2"/>
+  <ellipse cx="267" cy="100" rx="28" ry="32" fill="white" stroke="#FFD0D0" stroke-width="2"/>
+  <ellipse cx="133" cy="102" rx="16" ry="20" fill="#FFD0D0"/>
+  <ellipse cx="267" cy="102" rx="16" ry="20" fill="#FFD0D0"/>
+
+  <!-- Eyes -->
+  <ellipse cx="175" cy="162" rx="14" ry="16" fill="#1A1A1A"/>
+  <ellipse cx="225" cy="162" rx="14" ry="16" fill="#1A1A1A"/>
+  <circle cx="180" cy="156" r="5" fill="white"/>
+  <circle cx="230" cy="156" r="5" fill="white"/>
+  <circle cx="182" cy="154" r="2.5" fill="white"/>
+  <circle cx="232" cy="154" r="2.5" fill="white"/>
+  <ellipse cx="200" cy="183" rx="9" ry="6" fill="#FF9AAC"/>
+  <!-- Whiskers -->
+  <line x1="140" y1="175" x2="188" y2="180" stroke="#AAA" stroke-width="1.5"/>
+  <line x1="140" y1="185" x2="188" y2="185" stroke="#AAA" stroke-width="1.5"/>
+  <line x1="212" y1="180" x2="260" y2="175" stroke="#AAA" stroke-width="1.5"/>
+  <line x1="212" y1="185" x2="260" y2="185" stroke="#AAA" stroke-width="1.5"/>
+
+  <!-- Santa hat -->
+  <path d="M140 125 Q175 50 240 90 L250 115 Z" fill="#D32F2F"/>
+  <ellipse cx="145" cy="122" rx="35" ry="14" fill="white"/>
+  <circle cx="238" cy="90" r="12" fill="white"/>
+  <!-- Bow (hidden by hat) — small red -->
+  <path d="M258 112 Q275 100 282 115 Q272 120 258 112Z" fill="#B71C1C"/>
+  <path d="M258 112 Q240 100 233 115 Q243 120 258 112Z" fill="#D32F2F"/>
+  <circle cx="258" cy="112" r="6" fill="#FF1744"/>
+</svg>
